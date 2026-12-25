@@ -1,0 +1,7 @@
+build/
+dist/
+out/
+**/nbproject/private/
+.idea/workspace.xml
+.DS_Store
+.idea/
